@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Management - EventHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <h1>EventHub</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="admin-dashboard.html">Admin Dashboard</a>
+                <a href="participants.html">Participants</a>
+                <a href="admin-registrations.html">Registrations</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container admin-registrations-page">
+
+        <section class="admin-registrations-heading">
+            <h2>Registration Management</h2>
+            <p>Monitor all event registrations in one place.</p>
+        </section>
+
+        <section class="registration-overview">
+            <div>
+                <h3>All Registrations</h3>
+                <p>Review participant registration records.</p>
+            </div>
+            <span class="registration-count">0 Registrations</span>
+        </section>
+
+        <section class="registration-table-section">
+
+            <div class="table-heading">
+                <h3>Registration Records</h3>
+                <input type="search" placeholder="Search registrations...">
+            </div>
+
+            <div class="table-responsive">
+                <table class="management-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Participant Name</th>
+                            <th>Event Name</th>
+                            <th>Registration Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td colspan="5" class="empty-table">
+                                No registration records available yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

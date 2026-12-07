@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Events - EventHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <h1>EventHub</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="my-events.html">My Events</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-events">
+
+        <section class="my-events-heading">
+            <h2>My Registered Events</h2>
+            <p>Keep track of all the events you have joined.</p>
+        </section>
+
+        <section class="registration-summary">
+            <div>
+                <h3>My Registrations</h3>
+                <p>Your registered events will appear here.</p>
+            </div>
+
+            <span class="registration-count" id="registrationCount">
+                Loading...
+            </span>
+        </section>
+
+        <section class="registered-events" id="myEventsContainer">
+            <p>Loading your registered events...</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

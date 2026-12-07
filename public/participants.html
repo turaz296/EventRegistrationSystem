@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participants - EventHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <h1>EventHub</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="admin-dashboard.html">Admin Dashboard</a>
+                <a href="participants.html">Participants</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container participants-page">
+
+        <section class="participants-heading">
+            <h2>Participant Management</h2>
+            <p>View and manage registered participant accounts.</p>
+        </section>
+
+        <section class="participants-summary">
+            <div>
+                <h3>All Participants</h3>
+                <p>Manage the users registered on EventHub.</p>
+            </div>
+            <span class="participant-count">0 Participants</span>
+        </section>
+
+        <section class="participants-table-section">
+            <div class="table-heading">
+                <h3>Participant List</h3>
+                <input type="search" placeholder="Search participants..." id="participantSearch">
+            </div>
+
+            <div class="table-responsive">
+                <table class="management-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Full Name</th>
+                            <th>Email Address</th>
+                            <th>Account Type</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td colspan="5" class="empty-table">
+                                No participants available yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

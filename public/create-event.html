@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Event - EventHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <h1>EventHub</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="admin-dashboard.html">Admin Dashboard</a>
+                <a href="create-event.html">Create Event</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container create-event-page">
+
+        <section class="create-event-heading">
+            <h2>Create New Event</h2>
+            <p>Fill in the information below to publish a new event.</p>
+        </section>
+
+        <section class="create-event-card">
+
+            <form id="createEventForm">
+
+                <div class="form-group">
+                    <label for="eventTitle">Event Title</label>
+                    <input type="text" id="eventTitle" placeholder="Enter event title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDescription">Event Description</label>
+                    <textarea id="eventDescription" rows="4" placeholder="Describe your event..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDate">Event Date</label>
+                    <input type="date" id="eventDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventTime">Event Time</label>
+                    <input type="time" id="eventTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventLocation">Event Location</label>
+                    <input type="text" id="eventLocation" placeholder="Enter event location" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventCapacity">Maximum Participants</label>
+                    <input type="number" id="eventCapacity" min="1" placeholder="Enter participant limit" required>
+                </div>
+
+                <button type="submit" class="auth-btn">Create Event</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

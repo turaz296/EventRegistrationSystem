@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EventHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <h1>EventHub</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="admin-dashboard.html">Admin Dashboard</a>
+                <a href="login.html">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container admin-dashboard">
+
+        <section class="admin-heading">
+            <div>
+                <h2>Admin Dashboard</h2>
+                <p>Manage events and monitor participant activities.</p>
+            </div>
+            <a href="create-event.html" class="admin-create-btn">+ Create New Event</a>
+        </section>
+
+        <section class="admin-stats">
+
+            <div class="admin-stat-card">
+                <div class="stat-icon">📅</div>
+                <h3>Total Events</h3>
+                <p>0</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="stat-icon">👥</div>
+                <h3>Total Participants</h3>
+                <p>0</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="stat-icon">📝</div>
+                <h3>Total Registrations</h3>
+                <p>0</p>
+            </div>
+
+        </section>
+
+        <section class="admin-actions">
+            <h3>Management Options</h3>
+
+            <div class="admin-action-grid">
+
+                <div class="admin-action-card">
+                    <h4>Event Management</h4>
+                    <p>Create, update and manage university events.</p>
+                    <a href="create-event.html">Manage Events →</a>
+                </div>
+
+                <div class="admin-action-card">
+                    <h4>Participant Management</h4>
+                    <p>View participants and their registration details.</p>
+                    <a href="participants.html">View Participants →</a>
+                </div>
+
+                <div class="admin-action-card">
+                    <h4>Registration Management</h4>
+                    <p>Monitor event registrations and participation.</p>
+                    <a href="admin-registrations.html">View Registrations →</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
